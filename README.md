@@ -24,6 +24,27 @@ I build responsive, easy-to-use web applications with React, Next.js, Laravel an
 
 ## Projects
 
+### Company projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **DataHub** | Business data platform with a public website and a role-based CRM for data entry, quality checks, allocation, reports and exports | Next.js, TypeScript, Prisma, MySQL |
+| **AdPilot** | CRM application with a web app and a background worker | Next.js, TypeScript, MySQL, Docker |
+| **ContentFlow** | Content calendar and publishing workflow for creative teams, with large video uploads and role-based queues | TypeScript, Vite, Node.js, PostgreSQL |
+| **AI Studio (India and USA)** | AI video agency websites with a built-in lead management portal; the USA site adds PayPal checkout and PDF receipts | TanStack Start, React, TypeScript, Supabase |
+| **Corporate website (USA)** | Company website covering services, industries, case studies and a blog | Next.js, React, TypeScript, Tailwind CSS |
+| **QIMD** | Training institute website with course content management and a lead CRM | Next.js, TypeScript, Prisma, PostgreSQL |
+| **Anay Jagtap Portfolio** | Personal brand website with 3D and scroll animation | Next.js, Three.js, GSAP, Prisma |
+| **Anveya Designs** | Interior design website with a portfolio, enquiry forms and an admin panel | Next.js, JavaScript, MySQL |
+| **Nivie Designs** | Animated interior design landing page with enquiry management | Next.js, GSAP, MySQL |
+| **Podcast** | Podcast website | Next.js, TypeScript, Prisma |
+| **Healthcare ads landing page (India)** | Campaign page with a lead dashboard and conversion tracking | Next.js, Tailwind CSS, MySQL |
+| **Meta ads landing page (USA)** | Landing page for Meta ad campaigns | Next.js, TypeScript, Tailwind CSS |
+
+The source code for company projects is private.
+
+### Personal projects
+
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [Employee Task Management System](https://github.com/SakshiGadikar/TMS) | Task assignment with admin and employee roles, notifications, file uploads and CSV or Excel reports | React, TypeScript, Node.js, Express, Prisma, MySQL |
