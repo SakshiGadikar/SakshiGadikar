@@ -53,10 +53,9 @@ The source code for company projects is private.
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [Employee Task Management System](https://github.com/SakshiGadikar/TMS) | Task assignment with admin and employee roles, notifications, file uploads and CSV or Excel reports | React, TypeScript, Node.js, Express, Prisma, MySQL |
-| [Portfolio](https://github.com/SakshiGadikar/Portfolio) | My personal portfolio website | HTML, CSS, JavaScript |
-| [Arithwise](https://github.com/SakshiGadikar/arithwise-website) | Multi-page website for a technology consulting business | HTML, CSS, JavaScript, Webflow |
-| [Ariths](https://github.com/SakshiGadikar/Ariths) | Animated portfolio website for a design agency | HTML, CSS, GSAP, Webflow |
+| **Employee Task Management System** | Task assignment with admin and employee roles, notifications, file uploads and CSV or Excel reports | React, TypeScript, Node.js, Express, Prisma, MySQL |
+| **Portfolio** | My personal portfolio website | HTML, CSS, JavaScript |
+| **Arithwise** | Multi-page website for a technology consulting business | HTML, CSS, JavaScript, Webflow |
 
 ## Get in touch
 
