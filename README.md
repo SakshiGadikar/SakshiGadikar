@@ -7,6 +7,12 @@ I build responsive, easy-to-use web applications with React, Next.js, Laravel an
 [![Portfolio](https://img.shields.io/badge/Portfolio-View-222222?style=flat-square)](https://portfolio-tau-gold-4dw26afkhr.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/sakshi-gadikar)
 
+## Current role
+
+**Full Stack Developer at Quickupp Softech** (August 2026 to present, Pune, India)
+
+I build web applications, CRMs and admin panels, lead development work from planning to deployment, and connect products to payment gateways and third-party APIs.
+
 ## What I do
 
 - **Frontend development:** responsive interfaces with reusable components and smooth animation
